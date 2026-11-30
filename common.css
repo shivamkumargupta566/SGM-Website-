@@ -1,0 +1,24 @@
+:root{--navy:#0f2557;--navy2:#1a3a7a;--gold:#c9a227;--gold2:#f5d77a;--cream:#fffaf0;--ink:#1f2937}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:'Poppins',sans-serif;color:var(--ink);background:#fff}
+h1,h2,h3,.brand-name{font-family:'Playfair Display',serif}
+.topbar{background:var(--navy);color:var(--gold2);font-size:.82rem}
+.topbar a{color:var(--gold2);text-decoration:none}
+.navbar{box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.navbar-brand img{height:52px;width:auto}
+.brand-name{color:var(--navy);font-weight:700;line-height:1.1}
+.nav-link{font-weight:500;color:var(--ink)!important}
+.nav-link:hover,.nav-link.active{color:var(--navy)!important}
+.btn-brand{background:linear-gradient(135deg,var(--navy),var(--navy2));color:#fff;border:0;border-radius:50px;padding:.6rem 1.6rem;font-weight:500;transition:.3s}
+.btn-brand:hover{color:#fff;transform:translateY(-2px);box-shadow:0 8px 20px rgba(15,37,87,.35)}
+.btn-gold{background:var(--gold);color:#111;border:0;border-radius:50px;padding:.6rem 1.6rem;font-weight:600}
+.btn-gold:hover{background:#a8861a;color:#fff}
+.sec-title{text-align:center;margin-bottom:48px}
+.sec-title small{color:var(--gold);font-weight:600;letter-spacing:2px;text-transform:uppercase}
+.sec-title h2{color:var(--navy);font-weight:700;margin-top:6px}
+.sec-title .line{width:70px;height:4px;background:var(--gold);margin:12px auto 0;border-radius:4px}
+footer{background:#08142f;color:#cbd5e1}
+footer a{color:var(--gold2);text-decoration:none}
+footer a:hover{color:#fff}
+.wa{position:fixed;bottom:20px;left:20px;background:#25d366;color:#fff;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.7rem;z-index:99;box-shadow:0 6px 18px rgba(0,0,0,.3)}
+.wa:hover{color:#fff;transform:scale(1.1)}
