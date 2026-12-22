@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Saraswati Gyan Mandir Pvt. Ltd. | School in Birgunj – Admission Open</title>
 <meta name="description" content="Saraswati Gyan Mandir Pvt. Ltd., Birgunj Metropolitan City-19, Madhesh Province. Quality education from Nursery to Class 8. Enroll now.">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="logo.webp">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -72,10 +72,63 @@ section{padding:80px 0}
 .qc .q{font-family:'Playfair Display',serif;font-size:clamp(1.2rem,3vw,1.9rem);color:var(--gold2);max-width:760px;margin:auto}
 .qc .carousel-indicators [data-bs-target]{background:var(--gold)}
 .finder{background:#fff;border-radius:20px;box-shadow:0 10px 32px rgba(15,37,87,.14);padding:32px;border-top:6px solid var(--gold)}
+
+/* Floating Call and WhatsApp controls aligned to the right edge */
+.call,.wa{position:fixed!important;left:auto!important;right:20px!important;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;z-index:1001;box-shadow:0 6px 18px rgba(0,0,0,.22)}
+.call{bottom:92px!important}
+.wa{bottom:20px!important;background:#20bf68;color:#fff}
+.fmenu{position:fixed!important;left:auto!important;right:88px!important;z-index:1002;display:none;flex-direction:column;gap:8px;padding:12px;background:#fff;border-radius:16px;box-shadow:0 14px 38px rgba(0,0,0,.22);max-width:calc(100vw - 110px)}
+.fmenu.show{display:flex}
+.fmenu a{display:block;background:#f4f6fa;color:#10264f;padding:11px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+#top{left:20px!important;right:auto!important}
+@media(max-width:575.98px){
+ .call,.wa{right:14px!important;width:50px;height:50px}
+ .call{bottom:78px!important}
+ .wa{bottom:14px!important}
+ .fmenu{right:74px!important;left:auto!important;max-width:calc(100vw - 90px)}
+ #top{left:14px!important;right:auto!important}
+}
+
+
+/* Contact section card height and footer alignment correction */
+#contact .row{align-items:stretch}
+#contact .col-lg-5{display:flex;flex-direction:column;align-items:stretch;gap:14px}
+#contact .col-lg-5 .feature{
+  height:auto!important;
+  min-height:0!important;
+  flex:0 0 auto!important;
+  padding:22px 24px!important;
+  margin:0!important;
+  overflow:visible!important;
+}
+#contact .col-lg-5 .feature h6{margin:0 0 10px!important}
+#contact .col-lg-5 .feature p{margin:0!important;line-height:1.65}
+#contact .col-lg-5 .feature:hover{transform:none}
+#contact .col-lg-5>.btn{margin:0!important;min-height:48px;flex:0 0 auto}
+#contact .col-lg-7{min-height:340px}
+#contact iframe{display:block;height:100%;min-height:340px}
+footer{clear:both;position:relative}
+footer .row{align-items:flex-start}
+footer .col-md-5 img{display:block;object-fit:contain;max-width:100%}
+@media(max-width:991.98px){
+ #contact .col-lg-5 .feature{width:100%}
+ #contact .col-lg-7{min-height:300px}
+ #contact iframe{min-height:300px}
+}
+
+
+/* Reduce the excessive blank space above the footer and add a clear school introduction */
+#contact{padding-bottom:26px !important;margin-bottom:0 !important}
+#contact .row{margin-bottom:0}
+#contact iframe{display:block}
+footer{margin-top:0 !important;padding-top:34px !important}
+footer .footer-school-intro{max-width:470px}
+footer .footer-about-text{max-width:440px;color:rgba(255,255,255,.78);font-size:.88rem;line-height:1.7;margin:8px 0 0}
+@media(max-width:767.98px){#contact{padding-bottom:22px !important}footer{padding-top:28px !important}footer .footer-about-text{font-size:.84rem}}
 </style>
 </head>
 <body>
-<div id="pre"><img src="logo.png" alt="Loading"><div class="spinner-border spinner-border-sm" style="color:var(--gold)"></div></div>
+<div id="pre"><img src="logo.webp" alt="Loading"><div class="spinner-border spinner-border-sm" style="color:var(--gold)"></div></div>
 
 <div id="prog"></div>
 <div class="topbar py-2 d-none d-md-block">
@@ -88,7 +141,7 @@ section{padding:80px 0}
 <nav class="navbar navbar-expand-lg bg-white sticky-top">
   <div class="container">
     <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
-      <img src="logo.png" alt="Saraswati Gyan Mandir logo">
+      <img src="logo.webp" alt="Saraswati Gyan Mandir logo">
       <span class="brand-name">Saraswati Gyan Mandir<br><small style="font-size:.7rem;font-family:Poppins;color:#6b7280;font-weight:400">Pvt. Ltd.</small></span>
     </a>
     <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav"><span class="navbar-toggler-icon"></span></button>
@@ -100,6 +153,7 @@ section{padding:80px 0}
         <li class="nav-item"><a class="nav-link" href="#facilities">Facilities</a></li>
         <li class="nav-item"><a class="nav-link" href="#transport">Transport</a></li>
         <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="portal.html">Management Portal</a></li>
         <li class="nav-item ms-lg-2"><a class="btn btn-brand" href="admission.html">Enroll Now</a></li>
       </ul>
     </div>
@@ -119,7 +173,7 @@ section{padding:80px 0}
         <a href="admission.html" class="btn btn-gold me-2 mb-2">Enroll Now <i class="bi bi-arrow-right"></i></a>
         <a href="#about" class="btn btn-outline-light rounded-pill px-4 mb-2">Know More</a>
       </div>
-      <div class="col-lg-5 text-center"><div id="tilt" style="transition:transform .15s"><img src="logo.png" alt="School logo"></div></div>
+      <div class="col-lg-5 text-center"><div id="tilt" style="transition:transform .15s"><img src="logo.webp" alt="School logo"></div></div>
     </div>
   </div>
 </header>
@@ -136,7 +190,7 @@ section{padding:80px 0}
   <div class="container">
     <div class="sec-title reveal"><small>About Us</small><h2>A Temple of Knowledge</h2><div class="line"></div></div>
     <div class="row g-4 align-items-center">
-      <div class="col-lg-5 reveal text-center"><img src="logo.png" class="img-fluid" style="max-width:380px;filter:drop-shadow(0 12px 22px rgba(15,37,87,.3))" alt="Saraswati Gyan Mandir emblem"></div>
+      <div class="col-lg-5 reveal text-center"><img src="logo.webp" class="img-fluid" style="max-width:380px;filter:drop-shadow(0 12px 22px rgba(15,37,87,.3))" alt="Saraswati Gyan Mandir emblem"></div>
       <div class="col-lg-7 reveal">
         <h3 class="fw-bold" style="color:var(--navy)">Welcome to Saraswati Gyan Mandir</h3>
         <p class="text-secondary">Saraswati Gyan Mandir Pvt. Ltd. is a newly established school in Birgunj, Madhesh Province, built on three values &mdash; <b>Knowledge, Integrity and Success</b>. We nurture every child's academic, moral and physical growth through caring teachers, modern methods and a disciplined environment.</p>
@@ -267,7 +321,7 @@ section{padding:80px 0}
         <div class="col-lg-5"><h2 class="fw-bold">Have a Question?</h2><p class="mb-0" style="color:var(--gold2)">Send a quick enquiry. It opens WhatsApp with your message ready &mdash; no waiting.</p></div>
         <div class="col-lg-7">
           <div class="row g-2">
-            <div class="col-md-6"><input id="eqName" class="form-control" placeholder="Parent name"></div>
+            <div class="col-md-6"><input id="eqName" class="form-control letters-only" placeholder="Parent name" pattern="[\p{L}\p{M}][\p{L}\p{M} .'-]*" title="Please enter letters only." autocomplete="name"></div>
             <div class="col-md-6"><select id="eqClass" class="form-select"><option>Nursery</option><option>LKG</option><option>UKG</option><option>Class 1</option><option>Class 2</option><option>Class 3</option><option>Class 4</option><option>Class 5</option><option>Class 6</option><option>Class 7</option><option>Class 8</option></select></div>
             <div class="col-md-6"><button class="btn btn-gold w-100 eq" data-n="9779717400020"><i class="bi bi-whatsapp"></i> 9717400020</button></div>
             <div class="col-md-6"><button class="btn btn-gold w-100 eq" data-n="9779807112486"><i class="bi bi-whatsapp"></i> 9807112486</button></div>
@@ -309,7 +363,7 @@ section{padding:80px 0}
 <footer class="pt-5 pb-3">
   <div class="container">
     <div class="row g-4">
-      <div class="col-md-5"><img src="logo.png" alt="logo" style="height:84px;background:#fff;padding:6px;border-radius:12px" class="mb-2"><p class="small">Knowledge · Integrity · Success<br>Estd. 2083 B.S.</p></div>
+      <div class="col-md-5 footer-school-intro"><img src="logo.webp" alt="Saraswati Gyan Mandir school logo" style="height:84px;background:#fff;padding:6px;border-radius:12px" class="mb-2"><p class="small mb-2">Knowledge · Integrity · Success<br>Estd. 2083 B.S.</p><p class="footer-about-text">Saraswati Gyan Mandir Pvt. Ltd. is dedicated to providing quality education in a safe, caring and disciplined environment. We encourage curiosity, creativity and confidence through meaningful learning, strong values and supportive guidance. Our aim is to help every child build a strong foundation and grow into a responsible, capable and compassionate individual.</p></div>
       <div class="col-md-3"><h6 class="text-white">Quick Links</h6><ul class="list-unstyled small"><li><a href="#about">About</a></li><li><a href="#academics">Academics</a></li><li><a href="#activities">Activities</a></li><li><a href="#transport">Transport</a></li><li><a href="admission.html">Enroll Now</a></li><li><a href="#contact">Contact</a></li><li><a href="#home">↑ Back to Top</a></li></ul></div>
       <div class="col-md-4"><h6 class="text-white">Contact</h6><p class="small mb-1"><i class="bi bi-telephone"></i> 9808425703, 9807112486, 9717400020</p><p class="small">Birgunj-19, Madhesh Province</p><button id="shareBtn" class="btn btn-sm btn-outline-light rounded-pill"><i class="bi bi-share"></i> Share this website</button></div>
     </div>
@@ -358,6 +412,8 @@ document.querySelectorAll('a[href^="#"]').forEach(a=>{if(a.closest('#view-enroll
 if(h==='#home'||h==='#')scrollTo({top:0,behavior:'smooth'});else{const t=document.querySelector(h);if(t)scrollTo({top:t.getBoundingClientRect().top+scrollY-75,behavior:'smooth'})}
 const nv=document.getElementById('nav');if(nv&&nv.classList.contains('show'))bootstrap.Collapse.getOrCreateInstance(nv).hide()})});
 document.querySelectorAll('.flip').forEach(f=>f.addEventListener('click',()=>f.classList.toggle('on')));
+const enquiryName=document.getElementById('eqName');
+enquiryName.addEventListener('input',()=>{enquiryName.value=enquiryName.value.replace(/[^\p{L}\p{M} .'-]/gu,'')});
 document.querySelectorAll('.eq').forEach(b=>b.onclick=()=>{const n=document.getElementById('eqName').value.trim()||'a parent',c=document.getElementById('eqClass').value;
 window.open('https://wa.me/'+b.dataset.n+'?text='+encodeURIComponent(`Hello, I am ${n}. I want admission information for ${c} at Saraswati Gyan Mandir.`),'_blank')});
 
